@@ -5,30 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Terms of service · {{APP_NAME}}</title>
     <meta name="description" content="Terms of service for {{APP_NAME}} by theskyspace." />
+    <meta name="theme-color" content="#fbf3e9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120c1c" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="/_shared/style.css" />
   </head>
   <body>
+    <nav class="brand-bar" aria-label="Breadcrumb">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <a href="/">theskyspace</a>
+      <span class="sep">/</span>
+      <span>{{APP_NAME}}</span>
+      <span class="sep">/</span>
+      <span>terms</span>
+    </nav>
+
     <main>
       <header class="page-header">
-        <p class="eyebrow">{{APP_NAME}}</p>
+        <p class="eyebrow">{{APP_NAME}} · the small print</p>
         <h1>Terms of service</h1>
-        <p class="meta">Last updated: {{LAST_UPDATED}}</p>
+        <p class="meta">Last updated {{LAST_UPDATED}}</p>
       </header>
 
-      <h2>Acceptance</h2>
+      <p class="lead">{{LEAD_PARAGRAPH}}</p>
+
+      <h2 id="acceptance"><span class="num">01</span>Acceptance<a href="#acceptance" class="anchor">#</a></h2>
       <p>
         By installing or using {{APP_NAME}}, you agree to these terms. If you don't agree, don't
         install or use the app.
       </p>
 
-      <h2>License</h2>
+      <h2 id="license"><span class="num">02</span>License<a href="#license" class="anchor">#</a></h2>
       <p>
         theskyspace grants you a personal, non-exclusive, non-transferable, revocable license to
-        use {{APP_NAME}} on devices you own or control, for non-commercial personal use, subject to
-        these terms.
+        use {{APP_NAME}} on devices you own or control, for non-commercial personal use, subject
+        to these terms.
       </p>
 
-      <h2>Restrictions</h2>
+      <h2 id="restrictions"><span class="num">03</span>Restrictions<a href="#restrictions" class="anchor">#</a></h2>
       <p>You agree not to:</p>
       <ul>
         <li>Reverse-engineer, decompile, or disassemble the app except where the law expressly permits</li>
@@ -37,22 +50,22 @@
         <li>Attempt to interfere with the app's normal operation or with the ad-serving network</li>
       </ul>
 
-      <h2>Ads</h2>
+      <h2 id="ads"><span class="num">04</span>Ads<a href="#ads" class="anchor">#</a></h2>
       <p>
         {{APP_NAME}} is supported by ads served via Google AdMob. Ad content is selected by Google
-        and may be personalized based on your consent choices. We don't endorse advertised products
-        and aren't responsible for them. See our
+        and may be personalized based on your consent choices. We don't endorse advertised
+        products and aren't responsible for them. See our
         <a href="./privacy.html">privacy policy</a> for what data ad-serving involves.
       </p>
 
-      <h2>No warranty</h2>
+      <h2 id="warranty"><span class="num">05</span>No warranty<a href="#warranty" class="anchor">#</a></h2>
       <p>
         {{APP_NAME}} is provided "as is" without warranty of any kind. To the maximum extent
         permitted by law, theskyspace disclaims all warranties, express or implied, including
         merchantability, fitness for a particular purpose, and non-infringement.
       </p>
 
-      <h2>Limitation of liability</h2>
+      <h2 id="liability"><span class="num">06</span>Limitation of liability<a href="#liability" class="anchor">#</a></h2>
       <p>
         To the maximum extent permitted by law, theskyspace shall not be liable for any indirect,
         incidental, special, consequential, or punitive damages, or any loss of profits or data,
@@ -60,20 +73,20 @@
         arising from your use of {{APP_NAME}} shall not exceed five US dollars (USD 5.00).
       </p>
 
-      <h2>Termination</h2>
+      <h2 id="termination"><span class="num">07</span>Termination<a href="#termination" class="anchor">#</a></h2>
       <p>
-        You can stop using {{APP_NAME}} at any time by uninstalling it. We may terminate or suspend
-        access to the app at any time without notice, for any reason, including violation of these
-        terms.
+        You can stop using {{APP_NAME}} at any time by uninstalling it. We may terminate or
+        suspend access to the app at any time without notice, for any reason, including violation
+        of these terms.
       </p>
 
-      <h2>Changes</h2>
+      <h2 id="changes"><span class="num">08</span>Changes<a href="#changes" class="anchor">#</a></h2>
       <p>
         We may update these terms from time to time. The "Last updated" date above reflects the
         most recent revision. Continued use of {{APP_NAME}} after a change constitutes acceptance.
       </p>
 
-      <h2>Contact</h2>
+      <h2 id="contact"><span class="num">09</span>Contact<a href="#contact" class="anchor">#</a></h2>
       <p>
         Questions about these terms:
         <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>.
@@ -81,7 +94,11 @@
 
       <footer class="page-footer">
         <span>© theskyspace</span>
-        <a href="/">All legal pages</a>
+        <div class="links">
+          <a href="./privacy.html">Privacy</a>
+          <a href="/">All legal pages</a>
+          <a href="#" class="back-top">↑ Top</a>
+        </div>
       </footer>
     </main>
   </body>

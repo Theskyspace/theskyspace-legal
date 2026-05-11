@@ -3,11 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>theskyspace — legal</title>
+    <title>theskyspace · legal</title>
     <meta name="description" content="Privacy policies and terms of service for theskyspace apps." />
+    <meta name="theme-color" content="#fbf3e9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120c1c" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="/_shared/style.css" />
   </head>
   <body>
+    <nav class="brand-bar" aria-label="Breadcrumb">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <a href="/">theskyspace</a>
+      <span class="sep">/</span>
+      <span>legal</span>
+    </nav>
+
     <main>
       <header class="page-header">
         <p class="eyebrow">theskyspace</p>
@@ -15,12 +24,17 @@
         <p class="meta">Privacy policies and terms of service for our apps.</p>
       </header>
 
+      <p class="lead">
+        Every theskyspace app gets its own privacy policy and terms, written in plain English. No
+        dark patterns, no trackers on these pages.
+      </p>
+
       <ul class="app-list">
         <li class="app-card">
           <h2>tidyroll</h2>
-          <p>Tinder-for-camera-roll photo cleanup on Android.</p>
+          <p class="tagline">Tinder-for-camera-roll photo cleanup on Android.</p>
           <div class="links">
-            <a href="/apps/tidyroll/privacy.html">Privacy policy</a>
+            <a href="/apps/tidyroll/privacy.html">Privacy</a>
             <a href="/apps/tidyroll/terms.html">Terms</a>
           </div>
         </li>
@@ -28,7 +42,9 @@
 
       <footer class="page-footer">
         <span>© theskyspace</span>
-        <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>
+        <div class="links">
+          <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>
+        </div>
       </footer>
     </main>
   </body>

@@ -41,13 +41,14 @@ Then open both files and fill the placeholders:
 |------------------------|--------------------------------------------------------------------------------------------------------|
 | `{{APP_NAME}}`         | Display name (e.g. `newapp`)                                                                          |
 | `{{LAST_UPDATED}}`     | Date in `DD Mon YYYY` format                                                                           |
-| `{{TLDR_LINE_1..3}}`   | Three short bullets users actually read                                                               |
+| `{{LEAD_PARAGRAPH}}`   | One-sentence intro (renders as drop-cap serif lead)                                                   |
+| `{{TLDR_LINE_1..3}}`   | Three short cells for the "At a glance" grid                                                          |
 | `{{APP_DATA_SUMMARY}}` | One sentence summarizing what the app stores locally                                                  |
 | `{{APP_DATA_BULLETS}}` | `<li>`-list of every data category the app stores or accesses                                         |
 | `{{SDK_DISCLOSURES}}`  | One `<h3>SDK name</h3>` + `<ul>` per SDK (AdMob, Firebase, etc.)                                      |
 | `{{PURPOSES_BULLETS}}` | `<li>`-list of why you collect each category                                                          |
 | `{{SHARING_SUMMARY}}`  | One paragraph naming each third party and linking their policy                                        |
-| `{{CONTROLS_BULLETS}}` | `<li>`-list of user controls (reset ad ID, revoke permission, clear storage, etc.)                    |
+| `{{CONTROL_CARDS}}`    | `<li>`-list with `.ctrl-icon` + `.ctrl-body` children (see tidyroll privacy.html for the SVG icon shape) |
 | `{{RETENTION_SUMMARY}}`| One paragraph on how long data lives                                                                  |
 | `{{SECURITY_SUMMARY}}` | One paragraph on encryption + sandbox claims                                                          |
 

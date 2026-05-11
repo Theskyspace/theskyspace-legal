@@ -4,76 +4,127 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy policy · tidyroll</title>
-    <meta name="description" content="Privacy policy for tidyroll, the Tinder-for-camera-roll photo cleanup app by theskyspace." />
+    <meta name="description" content="Privacy policy for tidyroll, the swipe-to-clean photo cleanup app by theskyspace." />
+    <meta name="theme-color" content="#fbf3e9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120c1c" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="/_shared/style.css" />
   </head>
   <body>
+    <nav class="brand-bar" aria-label="Breadcrumb">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <a href="/">theskyspace</a>
+      <span class="sep">/</span>
+      <span>tidyroll</span>
+      <span class="sep">/</span>
+      <span>privacy</span>
+    </nav>
+
     <main>
       <header class="page-header">
-        <p class="eyebrow">tidyroll</p>
+        <p class="eyebrow">tidyroll · the small print</p>
         <h1>Privacy policy</h1>
-        <p class="meta">Last updated: 11 May 2026</p>
+        <p class="meta">Last updated 11 May 2026 · Reading time ~4 minutes</p>
       </header>
 
+      <p class="lead">
+        tidyroll is a Tinder-for-camera-roll cleanup app that runs entirely on your phone. We
+        wrote this policy in plain English because legal pages shouldn't need a lawyer to decode.
+      </p>
+
       <div class="tldr">
-        <h3>The short version</h3>
-        <ul>
-          <li>tidyroll runs entirely on your device. We don't upload your photos or videos.</li>
-          <li>We have no server. We collect no analytics. We don't ask for your email.</li>
-          <li>The app shows ads via Google AdMob. AdMob collects a small amount of data (advertising ID, IP, ad interactions) to serve ads. You can review or revoke your ad consent any time in <em>Settings → Manage ad preferences</em>.</li>
-        </ul>
+        <h3>At a glance</h3>
+        <div class="tldr-grid">
+          <div class="tldr-cell">
+            <span class="dot" aria-hidden="true"></span>
+            <p>Your photos and videos never leave your device through tidyroll. There's no upload, no cloud, no copy.</p>
+          </div>
+          <div class="tldr-cell">
+            <span class="dot" aria-hidden="true"></span>
+            <p>We have no server, no analytics, and we don't know who you are. We never ask for your email.</p>
+          </div>
+          <div class="tldr-cell">
+            <span class="dot" aria-hidden="true"></span>
+            <p>Ads inside the app are served by Google AdMob. You can revoke consent any time from <em>Settings → Manage ad preferences</em>.</p>
+          </div>
+        </div>
       </div>
 
-      <h2>Who we are</h2>
+      <nav class="toc" aria-label="Contents">
+        <h3>Contents</h3>
+        <ol>
+          <li><span class="num">01</span><a href="#who-we-are">Who we are</a></li>
+          <li><span class="num">02</span><a href="#what-tidyroll-stores">What tidyroll stores</a></li>
+          <li><span class="num">03</span><a href="#sdks">What our SDKs collect</a></li>
+          <li><span class="num">04</span><a href="#why">Why we collect it</a></li>
+          <li><span class="num">05</span><a href="#sharing">Sharing</a></li>
+          <li><span class="num">06</span><a href="#controls">Your controls</a></li>
+          <li><span class="num">07</span><a href="#children">Children</a></li>
+          <li><span class="num">08</span><a href="#gdpr">EU / UK rights</a></li>
+          <li><span class="num">09</span><a href="#ccpa">California rights</a></li>
+          <li><span class="num">10</span><a href="#retention">Data retention</a></li>
+          <li><span class="num">11</span><a href="#security">Security</a></li>
+          <li><span class="num">12</span><a href="#changes">Changes</a></li>
+          <li><span class="num">13</span><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="who-we-are"><span class="num">01</span>Who we are<a href="#who-we-are" class="anchor" aria-label="Link to this section">#</a></h2>
       <p>
         tidyroll is built by <strong>theskyspace</strong>, a solo developer. You can reach us at
         <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>.
       </p>
 
-      <h2>What tidyroll itself stores</h2>
+      <h2 id="what-tidyroll-stores"><span class="num">02</span>What tidyroll stores<a href="#what-tidyroll-stores" class="anchor">#</a></h2>
       <p>
         tidyroll is a local-only utility. It reads photos and videos from your device's camera
         roll so you can review them, and writes a few small files in its own private storage to
         remember your progress between launches. <strong>It does not upload anything.</strong>
       </p>
-      <ul>
-        <li>
-          <strong>Camera roll access</strong> — Granted via the standard Android media permission
-          (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>). Photos and videos are
-          read and rendered locally inside the app. They never leave your device through tidyroll.
-        </li>
-        <li>
-          <strong>Local app state</strong> — Three small JSON files stored in tidyroll's private
-          app storage (only the app itself can read them):
-          <ul>
-            <li><code>onboarding.done</code> — a marker so we don't re-show the intro screens.</li>
-            <li><code>lifetime-stats.json</code> — counters: how many photos you've kept, tossed, and how many bytes you've freed.</li>
-            <li><code>swipe-state.json</code> — a list of asset IDs you've already swiped on, plus the queue of items in the bin awaiting deletion. This is what lets you pick up where you left off.</li>
-          </ul>
-          None of these contain any personally identifying information. All three are removed when
-          you uninstall the app or clear its storage.
-        </li>
-        <li>
-          <strong>Share sheet copies</strong> — When you swipe up to share a photo, tidyroll makes
-          a temporary copy of the file in its cache so the Android share sheet can forward it to
-          another app. The cache copy is recycled by Android automatically.
-        </li>
-        <li>
-          <strong>Deletions you initiate</strong> — Pressing <em>Empty bin</em> calls the standard
-          Android <code>MediaLibrary</code> delete flow, which prompts you with the system delete
-          dialog. tidyroll does not delete anything without your explicit confirmation.
-        </li>
-        <li>
-          <strong>No analytics, no telemetry, no crash reporter, no account.</strong> tidyroll
-          itself makes no network requests other than what's needed to serve ads (see below).
-        </li>
-      </ul>
 
-      <h2>What our SDKs collect</h2>
+      <div class="callout">
+        No tidyroll-originated network request ever carries your media. The only network traffic the app generates is what Google AdMob needs to fetch and measure ads.
+      </div>
+
+      <h3>Camera roll access</h3>
       <p>
-        tidyroll uses one third-party SDK: <strong>Google Mobile Ads (AdMob)</strong>. This SDK
-        operates inside the app to load and display advertising. Google is the data controller for
-        ad-related processing.
+        Granted via the standard Android media permission (<code>READ_MEDIA_IMAGES</code>,
+        <code>READ_MEDIA_VIDEO</code>). Photos and videos are read and rendered locally inside the
+        app.
+      </p>
+
+      <h3>Local app state</h3>
+      <p>Three small JSON files in tidyroll's private app storage — only the app itself can read them:</p>
+      <ul>
+        <li><code>onboarding.done</code> — a marker so we don't re-show the intro.</li>
+        <li><code>lifetime-stats.json</code> — counters: how many photos kept, tossed, bytes freed.</li>
+        <li><code>swipe-state.json</code> — IDs you've already swiped on, plus the queue of items in the bin awaiting deletion. This is what lets you resume.</li>
+      </ul>
+      <p>
+        None of these contain any personally identifying information. All three are removed when
+        you uninstall the app or clear its storage.
+      </p>
+
+      <h3>Share-sheet copies</h3>
+      <p>
+        When you swipe up to share a photo, tidyroll makes a temporary copy of the file in its
+        cache so the Android share sheet can forward it. The cache copy is recycled by Android
+        automatically.
+      </p>
+
+      <h3>Deletions you initiate</h3>
+      <p>
+        Pressing <em>Empty bin</em> calls the standard Android <code>MediaLibrary</code> delete
+        flow, which prompts you with the system delete dialog. tidyroll does not delete anything
+        without your explicit confirmation.
+      </p>
+
+      <h3>No analytics, no telemetry, no crash reporter, no account.</h3>
+      <p>tidyroll itself makes no network requests other than what's needed to serve ads (see below).</p>
+
+      <h2 id="sdks"><span class="num">03</span>What our SDKs collect<a href="#sdks" class="anchor">#</a></h2>
+      <p>
+        tidyroll bundles one third-party SDK: <strong>Google Mobile Ads (AdMob)</strong>. Google
+        is the data controller for ad-related processing.
       </p>
       <p>AdMob can collect:</p>
       <ul>
@@ -85,7 +136,7 @@
         <li><strong>App info</strong> — tidyroll's package name and version.</li>
       </ul>
       <p>
-        For the authoritative and most up-to-date list, see
+        For the authoritative list see
         <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noreferrer noopener">Google's AdMob privacy disclosures</a>
         and
         <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer noopener">how Google uses information from partner sites and apps</a>.
@@ -94,61 +145,85 @@
         We do not bundle any analytics, crash reporting, attribution, or marketing SDK in tidyroll.
       </p>
 
-      <h2>Why we collect this data</h2>
+      <h2 id="why"><span class="num">04</span>Why we collect it<a href="#why" class="anchor">#</a></h2>
       <ul>
         <li>To serve relevant ads inside the app.</li>
         <li>To prevent fraud and abuse of the ad network.</li>
         <li>To measure ad performance and pay developers like us.</li>
       </ul>
 
-      <h2>Sharing</h2>
+      <h2 id="sharing"><span class="num">05</span>Sharing<a href="#sharing" class="anchor">#</a></h2>
       <p>
         Google AdMob is the only third party that receives any data from tidyroll. We don't sell
         or share data with anyone else. AdMob processes this data under
         <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer noopener">Google's privacy policy</a>.
       </p>
 
-      <h2>Your controls</h2>
-      <ul>
+      <h2 id="controls"><span class="num">06</span>Your controls<a href="#controls" class="anchor">#</a></h2>
+      <ul class="control-grid">
         <li>
-          <strong>Reset or limit your advertising ID</strong>: Android <em>Settings → Google → Ads</em>.
-          You can reset the ID or opt out of ad personalization at the OS level.
+          <span class="ctrl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          </span>
+          <div class="ctrl-body">
+            <strong>Reset your advertising ID</strong>
+            Android <em>Settings → Google → Ads</em>. Reset the ID or opt out of personalization at the OS level.
+          </div>
         </li>
         <li>
-          <strong>Revoke or change ad consent</strong> (EU / UK / Switzerland users): open tidyroll
-          → tap the gear icon on Home → <em>Manage ad preferences</em>. This re-opens Google's
-          consent form so you can change your choices.
+          <span class="ctrl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </span>
+          <div class="ctrl-body">
+            <strong>Revoke or change ad consent</strong>
+            (EU / UK / Switzerland users.) In tidyroll: tap the gear icon on Home → <em>Manage ad preferences</em>.
+          </div>
         </li>
         <li>
-          <strong>Revoke camera roll access</strong>: Android <em>Settings → Apps → tidyroll →
-          Permissions</em>. tidyroll won't work without it but you can revoke at any time.
+          <span class="ctrl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          </span>
+          <div class="ctrl-body">
+            <strong>Revoke camera roll access</strong>
+            Android <em>Settings → Apps → tidyroll → Permissions</em>. tidyroll won't function without it but you can revoke any time.
+          </div>
         </li>
         <li>
-          <strong>Clear all local data</strong>: Android <em>Settings → Apps → tidyroll → Storage →
-          Clear storage</em>. This resets the app to a first-launch state.
+          <span class="ctrl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+          </span>
+          <div class="ctrl-body">
+            <strong>Clear all local data</strong>
+            Android <em>Settings → Apps → tidyroll → Storage → Clear storage</em>. Resets the app to first-launch state.
+          </div>
         </li>
         <li>
-          <strong>Delete everything</strong>: uninstall the app. All on-device data tidyroll
-          stored is removed.
+          <span class="ctrl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4"/><polyline points="16 11 12 7 8 11"/><path d="M12 7v14"/></svg>
+          </span>
+          <div class="ctrl-body">
+            <strong>Delete everything</strong>
+            Uninstall the app. All on-device data tidyroll stored is removed.
+          </div>
         </li>
       </ul>
 
-      <h2>Children</h2>
+      <h2 id="children"><span class="num">07</span>Children<a href="#children" class="anchor">#</a></h2>
       <p>
         tidyroll is not directed at children under 13. We do not knowingly collect personal
         information from children. If you believe a child has used the app, contact us at
         <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a> and we'll delete
-        anything we may hold (in practice, nothing — see "What tidyroll itself stores" above).
+        anything we may hold (in practice, nothing — see <a href="#what-tidyroll-stores">§02</a>).
       </p>
 
-      <h2>EU / UK rights (GDPR)</h2>
+      <h2 id="gdpr"><span class="num">08</span>EU / UK rights<a href="#gdpr" class="anchor">#</a></h2>
       <p>
         If you are in the European Economic Area, the United Kingdom, or Switzerland, you have
         the right to access, rectify, erase, restrict processing of, port, and object to
         processing of your personal data. tidyroll itself processes no personal data on a server.
         For ad-related processing, Google AdMob acts as the data controller and consent is
         collected through Google's IAB-compliant UMP consent flow shown on first launch. You can
-        change your choices anytime from <em>Settings → Manage ad preferences</em>.
+        change your choices any time from <em>Settings → Manage ad preferences</em>.
       </p>
       <p>
         To raise a complaint, email
@@ -156,7 +231,7 @@
         local data protection authority.
       </p>
 
-      <h2>California rights (CCPA / CPRA)</h2>
+      <h2 id="ccpa"><span class="num">09</span>California rights<a href="#ccpa" class="anchor">#</a></h2>
       <p>
         California residents have the right to know what personal information is collected, the
         right to delete it, and the right to opt out of "sale" or "sharing" of personal
@@ -165,29 +240,29 @@
         <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>.
       </p>
 
-      <h2>Data retention</h2>
+      <h2 id="retention"><span class="num">10</span>Data retention<a href="#retention" class="anchor">#</a></h2>
       <p>
-        All tidyroll data is stored on your device only and persists for as long as the app is
+        All tidyroll data is stored on your device and persists for as long as the app is
         installed. Uninstalling the app or clearing its storage removes everything. We retain no
         server-side records because we have no server. Google AdMob retains ad-related data per
         its own retention policies.
       </p>
 
-      <h2>Security</h2>
+      <h2 id="security"><span class="num">11</span>Security<a href="#security" class="anchor">#</a></h2>
       <p>
         tidyroll's local state lives in the app's private storage directory, protected by
         Android's standard app sandbox — other apps cannot read it without root. Network traffic
         from the AdMob SDK is encrypted in transit (HTTPS).
       </p>
 
-      <h2>Changes to this policy</h2>
+      <h2 id="changes"><span class="num">12</span>Changes<a href="#changes" class="anchor">#</a></h2>
       <p>
         We will update this page if our practices change. The "Last updated" date above always
         reflects the most recent revision. If tidyroll ever starts collecting new categories of
         personal information, we will prompt you in-app before doing so.
       </p>
 
-      <h2>Contact</h2>
+      <h2 id="contact"><span class="num">13</span>Contact<a href="#contact" class="anchor">#</a></h2>
       <p>
         Questions, complaints, or requests:
         <a href="mailto:theskyspacedev@gmail.com">theskyspacedev@gmail.com</a>.
@@ -195,7 +270,11 @@
 
       <footer class="page-footer">
         <span>© theskyspace</span>
-        <a href="/">All legal pages</a>
+        <div class="links">
+          <a href="./terms.html">Terms</a>
+          <a href="/">All legal pages</a>
+          <a href="#" class="back-top">↑ Top</a>
+        </div>
       </footer>
     </main>
   </body>
